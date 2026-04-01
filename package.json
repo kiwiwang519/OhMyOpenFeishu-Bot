@@ -1,0 +1,14 @@
+{
+  "name": "opencode-feishu-bridge",
+  "version": "1.0.0",
+  "description": "Bridge OpenCode to Feishu via WebSocket",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node setup.js"
+  },
+  "dependencies": {
+    "opencode-feishu": "^1.7.4"
+  },
+  "author": "",
+  "license": "MIT"
+}
