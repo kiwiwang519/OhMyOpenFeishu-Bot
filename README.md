@@ -1,4 +1,4 @@
-# OpenCode Feishu (Lark) Bridge 🚀
+# OhMyFeishu-Bot 🚀
 
 本项目提供了一键将 [OpenCode](https://opencode.ai/) (OhMyOpenCode) 接入**飞书 (Lark)** 的完整解决方案。
 通过底层 WebSocket 长连接，你可以直接在飞书客户端中与 OpenCode 代理进行对话、代码编写和任务执行，获得原生的 ChatOps 体验！
@@ -13,7 +13,7 @@
 ### 1. 克隆代码并安装依赖
 ```bash
 git clone <你的仓库地址>
-cd opencode-feishu-bridge
+cd OhMyFeishu-Bot
 npm install
 ```
 

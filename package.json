@@ -1,5 +1,5 @@
 {
-  "name": "opencode-feishu-bridge",
+  "name": "oh-my-feishu-bot",
   "version": "1.0.0",
   "description": "Bridge OpenCode to Feishu via WebSocket",
   "main": "index.js",
